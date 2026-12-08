@@ -592,7 +592,7 @@
 <section id="publications" class="alt-bg">
   <div class="container">
     <div class="section-header">
-      <div class="section-label">Scientific work</div>
+      <!--<div class="section-label">Scientific work</div>-->
       <h2>Publications &amp; Preprints</h2>
       <div class="divider"></div>
     </div>
@@ -623,9 +623,23 @@
 </section>
 
 <!-- Pour les preprint: status    = {preprint} and note      = {Preprint} -->
+<!-- Pour les forthcoming: status    = {forthcoming} -->
 <script>
 /* ── Embedded BibTeX data (mirrors emeric_papers.bib) ─────────────────── */
 const BIB_RAW = `
+@article{bercu2024saga,
+author = {Bercu, Bernard and Fredes, Luis and Gbaguidi, Em\\'eric},
+title = {On the SAGA Algorithm with Decreasing Step},
+journal = {SIAM Journal on Control and Optimization},
+volume = {64},
+number = {6},
+pages = {4228-4253},
+year = {2026},
+status = {published},
+doi = {10.1137/25M179748X},
+url = {https://doi.org/10.1137/25M179748X}
+}
+
 @article{gbaguidi2026accelerated,
   author    = {Gbaguidi, Em\\'eric and Hermant, Julien},
   title     = {Accelerated Stochastic Zeroth-Order Quasar-Convex Optimization},
@@ -652,16 +666,6 @@ const BIB_RAW = `
   status    = {published},
   url       = {https://openreview.net/pdf?id=npER8AaLSb},
   urltype   = {OpenReview}
-}
-
-@article{bercu2024saga,
-  author    = {Bercu, Bernard and Fredes, Luis and Gbaguidi, Em\\'eric},
-  title     = {On the SAGA algorithm with decreasing step},
-  journal   = {SIAM Journal on Control and Optimization},
-  year      = {2024},
-  status    = {forthcoming},
-  hal       = {https://hal.science/hal-04716858v1},
-  arxiv     = {https://arxiv.org/pdf/2410.03760}
 }
 `;
 /* ── LaTeX entity decoder ─────────────────────────────────────────────── */
@@ -813,13 +817,20 @@ render();
 <section id="talks">
   <div class="container">
     <div class="section-header">
-      <div class="section-label">Scientific dissemination</div>
+      <!--<div class="section-label">Scientific dissemination</div>-->
       <h2>Talks &amp; Conferences</h2>
       <div class="divider"></div>
     </div>
 
     <div class="talk-year-group">
       <div class="talk-year">2026</div>
+      <div class="talk-item">
+        <div class="talk-dot"></div>
+        <div>
+          <div class="talk-name">Probability Seminar</div>
+          <div class="talk-place">DIM-CMM (CNRS IRL2807) — Santiago de Chile</div>
+        </div>
+      </div>
       <div class="talk-item">
         <div class="talk-dot"></div>
         <div>
@@ -879,12 +890,12 @@ render();
 <section id="teaching" class="alt-bg">
   <div class="container">
     <div class="section-header">
-      <div class="section-label">Education &amp; Pedagogy</div>
+      <!--<div class="section-label">Education &amp; Pedagogy</div>-->
       <h2>Teaching</h2>
       <div class="divider"></div>
     </div>
     <p style="color:var(--muted); margin-bottom:1rem; font-size:.95rem;">
-      Université de Bordeaux (2024–2026) <!--Teaching assistant (TD) at -->
+      Université de Bordeaux (2024–present) <!--Teaching assistant (TD) at -->
     </p>
     <table class="teaching-table">
       <thead>
@@ -929,7 +940,7 @@ render();
 <section id="contact">
   <div class="container">
     <div class="section-header">
-      <div class="section-label">Get in touch</div>
+      <!--<div class="section-label">Get in touch</div>-->
       <h2>Contact</h2>
       <div class="divider"></div>
     </div>
